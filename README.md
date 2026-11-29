@@ -4,4 +4,4 @@ A scroll-driven 3D portfolio. A realistic character (Three.js, skinned GLB) chan
 
 Static site, no build step: `index.html`, `sarim.glb`, `fonts/`, `img/`.
 
-Live: https://muhammadsarimkhan.vercel.app
+Live: https://muhammadsarim.com
